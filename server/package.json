@@ -31,6 +31,6 @@
   },
   "overrides": {
     "tar": "^7.5.22",
-    "minimatch": "^11.0.3"
+    "minimatch": "^11.0.10"
   }
 }
